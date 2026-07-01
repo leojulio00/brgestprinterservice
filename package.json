@@ -1,0 +1,18 @@
+{
+  "name": "brgest-printer-service",
+  "version": "1.0.0",
+  "description": "Servidor de impressão local para a aplicação BRGest",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@alexssmusica/node-printer": "^0.8.1",
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  }
+}
